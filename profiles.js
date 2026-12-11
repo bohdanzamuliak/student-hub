@@ -75,4 +75,13 @@ const profiles = [
       },
     ],
   },
+  {
+    name: "Яна-Марія Паральчук",
+    initials: "К",
+    role: "GOIT · FULLSTACK",
+    description: "Аналітика, увага до деталей і системний підхід до задач",
+    links: [
+      { label: "Переглянути PDF", url: "files/Паральчук Soft Skills.pdf" },
+    ],
+  },
 ];
