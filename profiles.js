@@ -84,4 +84,12 @@ const profiles = [
       { label: "Переглянути PDF", url: "files/Паральчук Soft Skills.pdf" },
     ],
   },
+  {
+    name: "Бугера Діана",
+    initials: "К",
+    role: "GOIT · FULLSTACK",
+    description:
+      "Від бази в кібербезпеці — до Fullstack-розробки: послідовно вивчаю Frontend і Backend, щоб перетворювати власні ідеї на робочі вебпродукти.",
+    links: [{ label: "Переглянути PDF", url: "files/My Profile.pdf" }],
+  },
 ];
