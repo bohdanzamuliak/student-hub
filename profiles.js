@@ -21,7 +21,7 @@ const profiles = [
   {
     name: "Роман",
     initials: "Р",
-    role: "GOIT · FULL STACK",
+    role: "GOIT · FULLSTACK",
     description:
       "Вивчає веброзробку та прагне навчитися створювати й публікувати власні вебзастосунки.",
     links: [
@@ -34,7 +34,7 @@ const profiles = [
   {
     name: "Богдан Замуляк",
     initials: "БЗ",
-    role: "GOIT · FULLSTACK DEVELOPMENT",
+    role: "GOIT · FULLSTACK",
     description:
       "Цінує розвиток і навчання. Прагне самостійно втілювати власні ідеї у цифрові продукти.",
     links: [
@@ -53,6 +53,26 @@ const profiles = [
     links: [
       { label: "Переглянути PDF", url: "files/iryna-kozubenko.pdf" },
       { label: "Відкрити Canva", url: "https://canva.link/olxab5g7z3j50ko" },
+    ],
+  },
+  {
+    name: "Марія Ангелуша",
+    initials: "МА",
+    role: "GOIT · FULLSTACK",
+    description:
+      "Легко знаходжу спільну мову з людьми та вмію повністю занурюватися в те, що роблю.",
+    links: [{ label: "Переглянути PDF", url: "files/001 Canva Резюме.pdf" }],
+  },
+  {
+    name: "Коля",
+    initials: "К",
+    role: "GOIT · FULLSTACK",
+    description: "«Спочатку перевіряю, потім пишаюся результатом.»",
+    links: [
+      {
+        label: "Відкрити сайт",
+        url: "https://kolua23.github.io/goit-portfolio/",
+      },
     ],
   },
 ];
