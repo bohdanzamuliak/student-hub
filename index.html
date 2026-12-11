@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Спільний каталог студентських профілів GoIT."
+    />
+    <title>Student Hub — GoIT Community</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="profiles.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Student Hub — головна">
+        <span class="brand-mark">S</span>
+        <span>student<span class="brand-light">hub</span></span>
+      </a>
+      <a class="header-link" href="#students"
+        >Учасники <span aria-hidden="true">↗</span></a
+      >
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-dot"></span> GOIT · STUDENT COMMUNITY
+          </p>
+          <h1>Знайомтеся.<br /><span>Ми — майбутнє IT.</span></h1>
+          <p class="hero-text">
+            Різні історії та досвід і спільне прагнення розвиватися. Тут зібрані
+            наші студентські профілі — знайомтеся з кожним.
+          </p>
+          <a class="primary-button" href="#students"
+            >Переглянути профілі <span aria-hidden="true">↓</span></a
+          >
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="hero-card hero-card-main">
+            <div class="mini-avatars">
+              <span>Д</span><span>Р</span><span>Б</span><span>І</span>
+            </div>
+            <strong>Різні шляхи.<br />Спільна мета.</strong>
+            <small>LEARNING · BUILDING · GROWING</small>
+          </div>
+          <div class="floating-tag tag-top">STUDENT COMMUNITY</div>
+          <div class="floating-tag tag-bottom">OPEN TO IDEAS ✳</div>
+        </div>
+      </section>
+
+      <section class="intro-row" id="students">
+        <div>
+          <p class="eyebrow">НАША СПІЛЬНОТА</p>
+          <h2>Студентські профілі</h2>
+        </div>
+        <p class="intro-note">
+          Оберіть учасника, щоб дізнатися більше про його досвід, цілі та шлях у
+          розробці.
+        </p>
+      </section>
+
+      <section
+        class="profiles-grid"
+        id="profiles-list"
+        aria-label="Профілі студентів"
+      >
+        <p class="loading-message">Завантажуємо профілі…</p>
+      </section>
+
+      <section class="closing">
+        <p class="eyebrow">ОДНА СПІЛЬНОТА</p>
+        <h2>
+          Кожен має свою історію.<br /><span>Разом ми створюємо нову.</span>
+        </h2>
+        <p>
+          Навчаємося, ділимося досвідом і рухаємося вперед — крок за кроком.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>STUDENT HUB · GOIT COMMUNITY</span>
+      <span
+        >Зроблено з цікавістю до технологій <span class="heart">♥</span></span
+      >
+    </footer>
+  </body>
+</html>
