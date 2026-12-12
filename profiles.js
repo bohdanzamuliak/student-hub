@@ -77,7 +77,7 @@ const profiles = [
   },
   {
     name: "Яна-Марія Паральчук",
-    initials: "К",
+    initials: "Я-МП",
     role: "GOIT · FULLSTACK",
     description: "Аналітика, увага до деталей і системний підхід до задач",
     links: [
@@ -86,7 +86,7 @@ const profiles = [
   },
   {
     name: "Бугера Діана",
-    initials: "К",
+    initials: "БД",
     role: "GOIT · FULLSTACK",
     description:
       "Від бази в кібербезпеці — до Fullstack-розробки: послідовно вивчаю Frontend і Backend, щоб перетворювати власні ідеї на робочі вебпродукти.",
