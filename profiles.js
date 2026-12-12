@@ -92,4 +92,25 @@ const profiles = [
       "Від бази в кібербезпеці — до Fullstack-розробки: послідовно вивчаю Frontend і Backend, щоб перетворювати власні ідеї на робочі вебпродукти.",
     links: [{ label: "Переглянути PDF", url: "files/My Profile.pdf" }],
   },
+  {
+    name: "Діана Бугера",
+    initials: "ДБ",
+    role: "GOIT · FULLSTACK",
+    description:
+      "Від бази в кібербезпеці — до Fullstack-розробки: послідовно вивчаю Frontend і Backend, щоб перетворювати власні ідеї на робочі вебпродукти.",
+    links: [{ label: "Переглянути PDF", url: "files/My Profile.pdf" }],
+  },
+  {
+    name: "Ольга Буріна",
+    initials: "ОБ",
+    role: "GOIT · FULLSTACK",
+    description:
+      "Поєдную відповідальність і високу залученість зі щирою цікавістю до нового: швидко адаптуюся в команді, ставлю прямі запитання й доводжу справи до сильного результату",
+    links: [
+      {
+        label: "Відкрити сайт",
+        url: "https://olha-burina.github.io/olha-profile/",
+      },
+    ],
+  },
 ];
