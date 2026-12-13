@@ -85,14 +85,6 @@ const profiles = [
     ],
   },
   {
-    name: "Бугера Діана",
-    initials: "БД",
-    role: "GOIT · FULLSTACK",
-    description:
-      "Від бази в кібербезпеці — до Fullstack-розробки: послідовно вивчаю Frontend і Backend, щоб перетворювати власні ідеї на робочі вебпродукти.",
-    links: [{ label: "Переглянути PDF", url: "files/My Profile.pdf" }],
-  },
-  {
     name: "Діана Бугера",
     initials: "ДБ",
     role: "GOIT · FULLSTACK",
